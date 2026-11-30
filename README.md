@@ -16,14 +16,8 @@ I design, deploy, and operate self-hosted AI and Linux systems daily — focusin
 - **[Aristotle](https://github.com/mihaelniko/aristotle)** — *Local-first AI tutoring & study platform for TU/e CSE*  
   TypeScript monorepo (`React 19`, `Fastify 5`, `SQLite WAL`, `Poppler`, `Excalidraw`, `CodeMirror 6`). Runs isolated per-session agents with server-enforced MCP tool permissions (`18` schema-validated tools), a zero-network Linux Bubblewrap (`bwrap`) code sandbox, live Canvas/TimeEdit `.ics` sync, adversarial prompt-injection evals, and Playwright E2E tests.
 
-- **[FirmLab](https://github.com/mihaelniko/firmlab)** — *Linux desktop workbench for USB firmware acquisition & binary analysis*  
-  Python (`PySide6` / `QML`, `NumPy`). Reads firmware over USB DFU / ADB when supported and maps binary images with binwalk-style header validation, 0–8 bits/byte entropy traces, structure carving, stream decompression, and hex inspection.
-
 - **[Tether](https://github.com/mihaelniko/tether)** — *Read-only Linux desktop browser for Android internal storage over ADB*  
   Python (`PySide6` / `QML`). Non-destructive USB browsing of Android devices with media previews (including HEIC/RAW), text inspection, hex dumps, and file extraction.
-
-- **[Powderhounds Instant Sort](https://github.com/mihaelniko/powderhounds-instant-sort)** — *Multi-column instant ratings sorting & weighted scoring*  
-  Shared JavaScript sorting core packaged as a browser script, Tampermonkey userscript, Node.js reference server, and ASP.NET C# port, verified with Playwright live checks across 28 tables (1,264 rows).
 
 #### Private / Self-Hosted Systems
 
