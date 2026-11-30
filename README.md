@@ -13,7 +13,7 @@ I design, deploy, and operate self-hosted AI and Linux systems daily — focusin
 
 #### Public Repositories
 
-- **[Aristotle](https://github.com/mihaelniko/aristotle)** — *Local-first AI tutoring & study platform for TU/e CSE*  
+- **[Aristotle](https://github.com/mihaelniko/aristotle)** — *Local-first AI tutoring & study platform for students*  
   TypeScript monorepo (`React 19`, `Fastify 5`, `SQLite WAL`, `Poppler`, `Excalidraw`, `CodeMirror 6`). Runs isolated per-session agents with server-enforced MCP tool permissions (`18` schema-validated tools), a zero-network Linux Bubblewrap (`bwrap`) code sandbox, live Canvas/TimeEdit `.ics` sync, adversarial prompt-injection evals, and Playwright E2E tests.
 
 - **[Tether](https://github.com/mihaelniko/tether)** — *Read-only Linux desktop browser for Android internal storage over ADB*  
